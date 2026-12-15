@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101821">
+  <meta name="description" content="Cómo instalar Royal Speak en Windows, activar Tailscale y aceptar la invitación a tu grupo.">
+  <title>Cómo instalar Royal Speak</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body class="guide-page">
+  <a class="skip" href="#guia">Saltar a la guía</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Royal Speak, inicio"><img src="assets/logo.svg" width="38" height="38" alt=""><span>Royal<span class="brand-accent">Speak</span></span></a>
+    <nav aria-label="Navegación">
+      <a href="index.html">Inicio</a>
+      <a class="nav-download" href="https://github.com/transcuartas/royal-speak/releases/download/v0.4.0/RoyalSpeak-Setup-0.4.0-x64.exe">Descargar <span aria-hidden="true">↓</span></a>
+    </nav>
+  </header>
+
+  <main id="guia" class="guide wrap">
+    <header class="guide-intro">
+      <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Windows 10 y 11 · 64 bits</p>
+      <h1>Instala Royal Speak</h1>
+      <p>Ten a mano la invitación de Royal Speak y el acceso a la red privada de Tailscale que te facilite quien organiza el grupo.</p>
+    </header>
+    <ol class="guide-steps">
+      <li><div>
+        <h2>Descarga y abre el instalador</h2>
+        <p>Ejecuta <strong>RoyalSpeak-Setup-0.4.0-x64.exe</strong> desde Descargas. Cuando termine, abre <strong>Royal Speak</strong> desde el menú Inicio si todavía no se ha abierto.</p>
+        <a class="button primary" href="https://github.com/transcuartas/royal-speak/releases/download/v0.4.0/RoyalSpeak-Setup-0.4.0-x64.exe">Descargar instalador <span aria-hidden="true">↓</span></a>
+      </div></li>
+      <li><div>
+        <h2>Activa tu acceso privado</h2>
+        <p>Si falta Tailscale, Royal Speak prepara su instalación. Acepta el permiso de Windows cuando aparezca y termina el inicio de sesión con tu propia cuenta. Puedes volver a iniciar este paso desde <strong>Configurar Tailscale</strong>.</p>
+        <p>Acepta la invitación de Tailscale que te haya pasado el organizador. Si la app todavía muestra la pantalla de conexión, vuelve a pulsar <strong>Conectar</strong> cuando Tailscale esté activo.</p>
+      </div></li>
+      <li><div>
+        <h2>Entra en Royal Speak</h2>
+        <p>Usa <strong>Continuar con Google</strong> o <strong>Continuar con Tailscale</strong>. Si es tu primera vez, abre el enlace de invitación que te hayan enviado. Para abrirlo dentro de la app de Windows, ve a <strong>Royal Speak → Conectar con un servidor</strong> y pega el enlace completo.</p>
+        <p>Una invitación a un servidor te incorpora a ese grupo. Si recibes una invitación para crear una cuenta, entrarás con tu lista de servidores vacía.</p>
+      </div></li>
+    </ol>
+    <section class="help" aria-labelledby="problemas">
+      <h2 id="problemas">Si algo falla</h2>
+      <details>
+        <summary>Windows muestra un aviso sobre el editor</summary>
+        <p>Esta versión carece de firma digital y Windows puede mostrar un aviso de SmartScreen. Comprueba que has obtenido el archivo desde la página oficial de Royal Speak en GitHub que te pasó el organizador.</p>
+      </details>
+      <details>
+        <summary>La app dice que no puede conectarse</summary>
+        <p>Comprueba que Tailscale está activo y que aceptaste la invitación a la red con la misma cuenta. Después reintenta con <strong>Conectar</strong>.</p>
+      </details>
+      <details>
+        <summary>El enlace no funciona</summary>
+        <p>Las invitaciones de Royal Speak son de un solo uso y caducan a los siete días. Pide al organizador que te genere otra.</p>
+      </details>
+      <details>
+        <summary>No oigo a nadie o no funciona el micrófono</summary>
+        <p>Dentro del grupo, elige un canal de voz y pulsa <strong>Entrar en la sala</strong>. Acepta el permiso del micrófono y comprueba que los botones de micrófono y auriculares están activados.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" width="28" height="28" alt=""> Royal Speak</a>
+    <a href="https://github.com/transcuartas/royal-speak/releases/tag/v0.4.0">Versión y archivo en GitHub <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
