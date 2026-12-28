@@ -281,3 +281,14 @@ h1, h2, p, figure { margin: 0; }
   .guide h1 { font-size: 39px; }
   .guide-steps li, .help details { break-inside: avoid; }
 }
+
+#web { scroll-margin-top: 24px; gap: 30px; margin-top: 0; }
+#web a { color: var(--blue); font-weight: 700; }
+#open-web { width: min(100%, 430px); flex-shrink: 0; font-size: 14px; }
+#private-link { display: block; width: 100%; margin: 6px 0 12px; padding: 12px; background: var(--background); color: var(--text); border: 1px solid #49647b; border-radius: 8px; font: inherit; }
+#open-web button { cursor: pointer; border: 0; font-family: inherit; }
+#web-error { color: #ffbfad; }
+.features { margin-bottom: 36px; }
+@media (max-width: 930px) {
+  #web { flex-direction: column; align-items: flex-start; }
+}

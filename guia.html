@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#101821">
-  <meta name="description" content="Cómo instalar Royal Speak en Windows, activar Tailscale y aceptar la invitación a tu grupo.">
+  <meta name="description" content="Cómo usar Royal Speak en Mac y Windows, activar Tailscale y aceptar la invitación a tu grupo.">
   <title>Cómo instalar Royal Speak</title>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="site.css">
@@ -15,31 +15,32 @@
     <a class="brand" href="index.html" aria-label="Royal Speak, inicio"><img src="assets/logo.svg" width="38" height="38" alt=""><span>Royal<span class="brand-accent">Speak</span></span></a>
     <nav aria-label="Navegación">
       <a href="index.html">Inicio</a>
-      <a class="nav-download" href="https://github.com/transcuartas/royal-speak/releases/download/v0.4.0/RoyalSpeak-Setup-0.4.0-x64.exe">Descargar <span aria-hidden="true">↓</span></a>
+      <a class="nav-download" href="https://github.com/transcuartas/royal-speak/releases/download/v0.4.1/RoyalSpeak-Setup-0.4.1-x64.exe">Descargar <span aria-hidden="true">↓</span></a>
     </nav>
   </header>
 
   <main id="guia" class="guide wrap">
     <header class="guide-intro">
-      <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Windows 10 y 11 · 64 bits</p>
-      <h1>Instala Royal Speak</h1>
+      <p class="eyebrow"><span class="signal" aria-hidden="true"></span> Navegador · Mac y Windows</p>
+      <h1>Entra en Royal Speak</h1>
       <p>Ten a mano la invitación de Royal Speak y el acceso a la red privada de Tailscale que te facilite quien organiza el grupo.</p>
     </header>
     <ol class="guide-steps">
       <li><div>
-        <h2>Descarga y abre el instalador</h2>
-        <p>Ejecuta <strong>RoyalSpeak-Setup-0.4.0-x64.exe</strong> desde Descargas. Cuando termine, abre <strong>Royal Speak</strong> desde el menú Inicio si todavía no se ha abierto.</p>
-        <a class="button primary" href="https://github.com/transcuartas/royal-speak/releases/download/v0.4.0/RoyalSpeak-Setup-0.4.0-x64.exe">Descargar instalador <span aria-hidden="true">↓</span></a>
+        <h2>Conecta Tailscale</h2>
+        <p>Acepta la invitación de red del organizador en el navegador. En Mac, instala <a href="https://tailscale.com/download/mac"><strong>Tailscale para macOS ↗</strong></a>. En Windows, Royal Speak te ayuda a instalarlo al arrancar. Conecta Tailscale con la misma cuenta que aceptó la invitación y déjalo activo.</p>
       </div></li>
       <li><div>
-        <h2>Activa tu acceso privado</h2>
-        <p>Si falta Tailscale, Royal Speak prepara su instalación. Acepta el permiso de Windows cuando aparezca y termina el inicio de sesión con tu propia cuenta. Puedes volver a iniciar este paso desde <strong>Configurar Tailscale</strong>.</p>
-        <p>Acepta la invitación de Tailscale que te haya pasado el organizador. Si la app todavía muestra la pantalla de conexión, vuelve a pulsar <strong>Conectar</strong> cuando Tailscale esté activo.</p>
+        <h2>Abre tu invitación personal</h2>
+        <p>En Mac o PC, abre directamente el enlace personal de Royal Speak que te pasó el organizador. También puedes pegarlo en la página de acceso. El enlace de Tailscale solo sirve para conectar a la red.</p>
+        <a class="button primary" href="index.html#web">Abrir en el navegador ↗</a>
+        <p>Si prefieres la app de Windows 10 u 11 de 64 bits, ejecuta el instalador y pulsa <strong>Ctrl + Mayús + I</strong> para pegar tu enlace personal.</p>
+        <a class="button outline" href="https://github.com/transcuartas/royal-speak/releases/download/v0.4.1/RoyalSpeak-Setup-0.4.1-x64.exe">Descargar para Windows ↓</a>
       </div></li>
       <li><div>
-        <h2>Entra en Royal Speak</h2>
-        <p>Usa <strong>Continuar con Google</strong> o <strong>Continuar con Tailscale</strong>. Si es tu primera vez, abre el enlace de invitación que te hayan enviado. Para abrirlo dentro de la app de Windows, ve a <strong>Royal Speak → Conectar con un servidor</strong> y pega el enlace completo.</p>
-        <p>Una invitación a un servidor te incorpora a ese grupo. Si recibes una invitación para crear una cuenta, entrarás con tu lista de servidores vacía.</p>
+        <h2>Elige cómo iniciar sesión</h2>
+        <p>Pulsa <strong>Continuar con Tailscale</strong> o <strong>Continuar con Google</strong>. En Windows, si eliges Google, termina en el navegador y vuelve a la app. Para volver a entrar, abre la dirección del servidor sin el código y usa el mismo método.</p>
+        <p>Una invitación de cuenta deja tu lista de servidores vacía. Para unirte al grupo, abre su invitación de servidor.</p>
       </div></li>
     </ol>
     <section class="help" aria-labelledby="problemas">
@@ -53,7 +54,7 @@
         <p>Comprueba que Tailscale está activo y que aceptaste la invitación a la red con la misma cuenta. Después reintenta con <strong>Conectar</strong>.</p>
       </details>
       <details>
-        <summary>El enlace no funciona</summary>
+        <summary>Me pide un código o el enlace ha caducado</summary><p>Si ya creaste tu cuenta, pulsa <strong>Ya tengo cuenta</strong> y abre la dirección base sin la parte que empieza por «?». Si es tu primera vez, pide tu enlace personal al organizador.</p>
         <p>Las invitaciones de Royal Speak son de un solo uso y caducan a los siete días. Pide al organizador que te genere otra.</p>
       </details>
       <details>
@@ -65,7 +66,7 @@
 
   <footer class="site-footer wrap">
     <a class="brand" href="index.html"><img src="assets/logo.svg" width="28" height="28" alt=""> Royal Speak</a>
-    <a href="https://github.com/transcuartas/royal-speak/releases/tag/v0.4.0">Versión y archivo en GitHub <span aria-hidden="true">↗</span></a>
+    <a href="https://github.com/transcuartas/royal-speak/releases/tag/v0.4.1">Versión y archivo en GitHub <span aria-hidden="true">↗</span></a>
   </footer>
 </body>
 </html>

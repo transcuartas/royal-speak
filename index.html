@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#101821">
-  <meta name="description" content="Descarga Royal Speak para Windows. Voz, chat y pantalla compartida para tu grupo privado.">
-  <title>Royal Speak · Descarga para Windows</title>
+  <meta name="description" content="Usa Royal Speak en el navegador o descarga la app para Windows. Voz, chat y pantalla compartida para tu grupo privado.">
+  <title>Royal Speak · Web y Windows</title>
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="site.css">
 </head>
@@ -18,7 +18,7 @@
     </a>
     <nav aria-label="Navegación">
       <a href="guia.html">Guía de instalación</a>
-      <a class="nav-download" href="https://github.com/transcuartas/royal-speak/releases/download/v0.4.0/RoyalSpeak-Setup-0.4.0-x64.exe">Descargar <span aria-hidden="true">↓</span></a>
+      <a class="nav-download" href="https://github.com/transcuartas/royal-speak/releases/download/v0.4.1/RoyalSpeak-Setup-0.4.1-x64.exe">Descargar <span aria-hidden="true">↓</span></a>
     </nav>
   </header>
 
@@ -29,10 +29,11 @@
         <h1 id="titular">Tu grupo.<br><em>Tu servidor.</em></h1>
         <p class="lead">Habla con tus colegas, comparte pantalla y organiza tus partidas en Royal Speak.</p>
         <div class="actions">
-          <a class="button primary" href="https://github.com/transcuartas/royal-speak/releases/download/v0.4.0/RoyalSpeak-Setup-0.4.0-x64.exe"><span>Descargar para Windows</span><span class="download-symbol" aria-hidden="true">↓</span></a>
-          <a class="button quiet" href="guia.html">Cómo instalarlo <span aria-hidden="true">↗</span></a>
+          <a class="button primary" href="#web">Abrir en el navegador ↗</a>
+          <a class="button outline" href="https://github.com/transcuartas/royal-speak/releases/download/v0.4.1/RoyalSpeak-Setup-0.4.1-x64.exe"><span>Descargar para Windows</span><span class="download-symbol" aria-hidden="true">↓</span></a>
+          
         </div>
-        <p class="release-meta">Windows 10 y 11 <span aria-hidden="true">·</span> 64 bits <span aria-hidden="true">·</span> v0.4.0</p>
+        <p class="release-meta">Web en Mac y PC · Windows 10 y 11 <span aria-hidden="true">·</span> 64 bits <span aria-hidden="true">·</span> v0.4.1</p>
       </div>
       <figure class="product">
         <div class="product-frame">
@@ -46,21 +47,32 @@
       </figure>
     </section>
 
+    <section class="entry wrap" id="web" aria-labelledby="entrada">
+      <div>
+        <h2 id="entrada">Royal Speak en el navegador</h2>
+        <p>Conecta Tailscale y pega el enlace personal de Royal Speak. La primera vez, elige Google o Tailscale y usa siempre el mismo método.</p>
+        <p><a href="guia.html">Ver la guía para Mac y Windows →</a></p>
+      </div>
+      <form id="open-web" autocomplete="off">
+        <label for="private-link">Enlace de Royal Speak</label>
+        <input id="private-link" type="url" required placeholder="https://…" spellcheck="false">
+        <button type="submit" class="button primary">Entrar en la web ↗</button>
+        <p id="web-error" role="alert"></p>
+      </form>
+    </section>
+    <script src="web.js" defer></script>
     <section class="features wrap" aria-label="Funciones de Royal Speak">
       <article><span class="feature-mark" aria-hidden="true">≈</span><div><h2>Voz, vídeo y pantalla</h2><p>Entra en una sala, activa la cámara o comparte lo que estás haciendo.</p></div></article>
       <article><span class="feature-mark" aria-hidden="true">#</span><div><h2>Canales y archivos</h2><p>Separa los temas en canales y comparte archivos con tu grupo.</p></div></article>
       <article><span class="feature-mark" aria-hidden="true">@</span><div><h2>Amigos y perfiles</h2><p>Personaliza tu perfil, añade a tus colegas y mándales mensajes directos.</p></div></article>
     </section>
 
-    <section class="entry wrap" aria-labelledby="entrada">
-      <div><h2 id="entrada">Entra con tu invitación</h2><p>Instala la app, activa Tailscale con tu cuenta y abre el enlace que te envíe quien organiza el grupo.</p></div>
-      <a class="button outline" href="guia.html">Ver la guía completa <span aria-hidden="true">→</span></a>
-    </section>
+
   </main>
 
   <footer class="site-footer wrap">
     <a class="brand" href="./"><img src="assets/logo.svg" width="28" height="28" alt=""> Royal Speak</a>
-    <a href="https://github.com/transcuartas/royal-speak/releases/tag/v0.4.0">Versión y archivo en GitHub <span aria-hidden="true">↗</span></a>
+    <a href="https://github.com/transcuartas/royal-speak/releases/tag/v0.4.1">Versión y archivo en GitHub <span aria-hidden="true">↗</span></a>
   </footer>
 </body>
 </html>
